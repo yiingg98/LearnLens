@@ -1,6 +1,6 @@
 """Load the OULAD tables into pandas DataFrames."""
 
-print("The name of this file is:", __name__)
+
 
 from pathlib import Path
 
